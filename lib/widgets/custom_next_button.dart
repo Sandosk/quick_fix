@@ -25,7 +25,7 @@ class CustomNextButton extends StatelessWidget {
           elevation: 2,
         ),
         onPressed: () {
-          Navigator.push(
+          Navigator.pushReplacement(
             context,
             MaterialPageRoute(builder: (context) => nextScreen),
           );
